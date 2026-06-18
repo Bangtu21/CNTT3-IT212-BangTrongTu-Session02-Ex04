@@ -1,0 +1,17 @@
+- Đáp án lựa chọn: B
+- Phân tích:
+  - Nhận diện rủi ro sai số của kiểu double trong bài toán tài chính.
+  - Tra cứu tài liệu Java để tìm giải pháp chuẩn là BigDecimal.
+  - Yêu cầu AI tối ưu lại mã nguồn theo đúng thực tiễn kỹ thuật.
+  - Tự kiểm thử với các trường hợp biên để xác minh tính chính xác trước khi nộp bài.
+- Phân tích nhược điểm các phương án còn lại:
+  - Phương án A:
+    - Sao chép nguyên văn kết quả AI mà không kiểm chứng.
+    - Phụ thuộc hoàn toàn vào AI.
+    - Có thể tạo ra sai số tài chính trong thực tế dù vẫn vượt qua các test đơn giản.
+    - Không thể hiện năng lực đánh giá và phản biện kết quả.
+  - Phương án C:
+    - float còn kém chính xác hơn double.
+    - Không giải quyết được vấn đề sai số mà còn làm tình hình tệ hơn.
+    - Không tra cứu tài liệu, không kiểm thử, thiếu trách nhiệm học thuật.
+    - Không phù hợp với các phép tính tiền tệ trong thực tế.
